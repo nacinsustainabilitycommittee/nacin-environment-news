@@ -1,22 +1,17 @@
 {
-  "collected_at": "2026-11-30T04:28:26+00:00",
-  "new_candidates": 15,
-  "pending_total": 179,
+  "collected_at": "2026-12-01T04:34:29+00:00",
+  "new_candidates": 2,
+  "pending_total": 180,
   "successful_searches": 6,
   "query_failures": [
     {
       "query": "\"wildlife trafficking\" OR \"wildlife smuggling\"",
-      "source": "GDELT",
-      "error": "Expecting value: line 1 column 1 (char 0)"
-    },
-    {
-      "query": "\"illegal wildlife trade\" OR \"pangolin seizure\"",
       "source": "GDELT",
       "error": "HTTP Error 429: Too Many Requests"
     }
   ],
   "new_by_source": {
     "GDELT": 0,
-    "Google News RSS": 15
+    "Google News RSS": 2
   }
 }
