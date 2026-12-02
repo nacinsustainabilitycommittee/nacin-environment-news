@@ -13,6 +13,9 @@ on:
       - 'site/analytics.html'
       - 'site/analytics.js'
       - 'site/analytics-core.js'
+      - 'site/archive.html'
+      - 'site/archive.css'
+      - 'site/archive.js'
   workflow_dispatch:
 permissions:
   contents: read
