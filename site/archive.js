@@ -100,6 +100,22 @@ function olderThan30Days(date) {
       const grid=make('div','archive-list');
       rows.forEach(({article:a,date}) => {
         const card=make('article','archive-entry');
+        
+const country = String(a.incident_country || '').trim();
+const state = String(a.incident_state || '').trim();
+
+const location = country
+  ? country + (
+      country.toLowerCase() === 'india' && state
+        ? ' · ' + state
+        : ''
+    )
+  : 'Location not verified';
+
+card.append(
+  make('div', 'country-label', location.toUpperCase())
+);
+
         card.append(make('span','archive-category',category(a)));
         card.append(make('h3',null,a.title || 'Untitled report'));
         const info = [a.source || 'News source',formattedDate(date)];
