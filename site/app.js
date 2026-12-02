@@ -14,7 +14,7 @@ function node(tag, cls, value) {
 
 function render() {
     const q = search.value.toLowerCase().trim();
-    const matched = articles.filter(x => [x.title, x.source, x.source_country, x.category].some(v => String(v || '').toLowerCase().includes(q)));
+    const matched = articles.filter(x => [x.title, x.source, x.category, x.incident_country, x.incident_state].some(v => String(v || '').toLowerCase().includes(q)));
     matched.sort((a, b) => sort.value === 'new' ? String(b.reviewed_at || '').localeCompare(String(a.reviewed_at || '')) : String(a.reviewed_at || '').localeCompare(String(b.reviewed_at || '')));
     count.textContent = matched.length + ' approved ' + (matched.length === 1 ? 'report' : 'reports');
     list.replaceChildren();
