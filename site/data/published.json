@@ -118,7 +118,9 @@
     "editor_note": "",
     "category": "Wildlife trafficking",
     "species": [
-      "Multiple species"
+      "Squirrel",
+      "Birds",
+      "Lizard"
     ],
     "incident_country": "India",
     "incident_state": "Tamil Nadu",
@@ -201,7 +203,8 @@
     "editor_note": "",
     "category": "Wildlife trafficking",
     "species": [
-      "Multiple species"
+      "Birds",
+      "Hedgehog"
     ],
     "incident_country": "Philippines",
     "metadata_status": "verified",
@@ -322,7 +325,8 @@
     "editor_note": "It is alleged that on 17 November, the men illegally possessed three lion cubs, two tiger cubs, two bat-eared foxes and three caracals, which they allegedly kept in unsafe plastic crates",
     "category": "Wildlife trafficking",
     "species": [
-      "Multiple species"
+      "Lion",
+      "Tiger"
     ],
     "incident_country": "South Africa",
     "metadata_status": "verified",
