@@ -1,34 +1,285 @@
 /* Self-contained archive styling; does not overwrite existing site theme. */
-.archive-wrap {max-width:1140px;margin:0 auto;padding:28px 20px 80px;}
-.archive-brand {display:flex;align-items:center;gap:14px;}
-.archive-brand strong {display:block;color:inherit;font-size:1.05rem;letter-spacing:.03em;}
-.archive-brand small {display:block;opacity:.75;margin-top:4px;}
-.archive-logo {width:55px;height:55px;object-fit:contain;flex-shrink:0;}
-.archive-nav {display:flex;gap:10px;flex-wrap:wrap;margin-bottom:26px;}
-.archive-nav a {text-decoration:none;padding:10px 14px;border-radius:7px;border:1px solid #b7cce1;color:#173e68;background:white;font-size:.95rem;}
-.archive-nav a[aria-current="page"] {background:#174a7e;color:white;border-color:#174a7e;}
-.archive-intro {padding:30px 34px;background:#10345a;color:white;border-radius:14px;margin-bottom:22px;}
-.archive-intro h1 {font-size:clamp(1.7rem,3vw,2.5rem);line-height:1.2;margin:8px 0 12px;color:#fff;}
-.archive-intro p {max-width:850px;margin:8px 0;color:#e7f0fa;line-height:1.6;}
-.archive-eyebrow {font-size:.8rem;letter-spacing:.12em;font-weight:700;color:#b7d9fa!important;}
-.archive-intro .archive-disclaimer {font-size:.85rem;color:#d2dfef;}
-.archive-controls {display:grid;grid-template-columns:1fr 1fr minmax(220px,2fr) 1.2fr auto;gap:12px;align-items:end;padding:18px;background:#edf4fa;border:1px solid #d2e1f0;border-radius:12px;}
-.archive-field label {display:block;font-size:.79rem;font-weight:700;margin-bottom:6px;color:#234467;}
-.archive-field select,.archive-field input {width:100%;box-sizing:border-box;padding:11px 10px;border:1px solid #abc2d8;border-radius:7px;background:#fff;color:#203b56;font-size:.92rem;min-height:44px;}
-.archive-clear {min-height:44px;padding:10px 15px;background:#174a7e;border:0;color:#fff;border-radius:7px;cursor:pointer;white-space:nowrap;font-weight:600;}
-.archive-clear:hover {background:#10345a;}
-.archive-status {display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;color:#44617a;margin:17px 0 10px;font-size:.9rem;}
-.archive-status p {margin:0;}
-.archive-month {margin:24px 0 28px;}
-.archive-month h2 {color:#153e64;font-size:1.28rem;border-bottom:2px solid #c5d9ec;padding-bottom:10px;margin-bottom:14px;}
-.archive-month h2 span {font-size:.86rem;font-weight:500;color:#647a90;margin-left:9px;}
-.archive-list {display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:14px;}
-.archive-entry {background:#fff;padding:20px;border:1px solid #dce5ee;border-radius:10px;box-shadow:0 2px 7px rgba(20,45,70,.04);overflow-wrap:anywhere;}
-.archive-entry h3 {font-size:1.05rem;line-height:1.45;color:#173b60;margin:8px 0;}
-.archive-category {display:inline-block;font-size:.75rem;font-weight:700;color:#174a7e;background:#e9f3ff;padding:5px 8px;border-radius:4px;}
-.archive-meta {color:#62768b;font-size:.83rem;line-height:1.55;}
-.archive-entry a {display:inline-block;margin-top:12px;color:#145995;font-weight:700;}
-.archive-empty {padding:35px;border:1px dashed #b4c9dc;border-radius:12px;background:#f5f9fd;color:#385775;}
-.archive-footer {color:#566b80;font-size:.85rem;margin-top:30px;}
-@media(max-width:850px){.archive-controls{grid-template-columns:1fr 1fr;}.archive-search{grid-column:1/-1;}.archive-clear{grid-column:1/-1;}.archive-intro{padding:24px 20px;}}
-@media(max-width:520px){.archive-controls{grid-template-columns:1fr;}.archive-search,.archive-clear{grid-column:auto;}.archive-nav a{flex:1 1 auto;text-align:center;}.archive-logo{width:44px;height:44px;}}
+.archive-wrap {
+  max-width: 1140px;
+  margin: 0 auto;
+  padding: 28px 20px 80px;
+}
+
+.archive-brand {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.archive-brand strong {
+  display: block;
+  color: inherit;
+  font-size: 1.05rem;
+  letter-spacing: .03em;
+}
+
+.archive-brand small {
+  display: block;
+  opacity: .75;
+  margin-top: 4px;
+}
+
+.archive-logo {
+  width: 55px;
+  height: 55px;
+  object-fit: contain;
+  flex-shrink: 0;
+}
+
+.archive-nav {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-bottom: 26px;
+}
+
+.archive-nav a {
+  text-decoration: none;
+  padding: 10px 14px;
+  border-radius: 7px;
+  border: 1px solid #b7cce1;
+  color: #173e68;
+  background: white;
+  font-size: .95rem;
+}
+
+.archive-nav a[aria-current="page"] {
+  background: #174a7e;
+  color: white;
+  border-color: #174a7e;
+}
+
+.archive-intro {
+  padding: 30px 34px;
+  background: #10345a;
+  color: white;
+  border-radius: 14px;
+  margin-bottom: 22px;
+}
+
+.archive-intro h1 {
+  font-size: clamp(1.7rem, 3vw, 2.5rem);
+  line-height: 1.2;
+  margin: 8px 0 12px;
+  color: #fff;
+}
+
+.archive-intro p {
+  max-width: 850px;
+  margin: 8px 0;
+  color: #e7f0fa;
+  line-height: 1.6;
+}
+
+.archive-eyebrow {
+  font-size: .8rem;
+  letter-spacing: .12em;
+  font-weight: 700;
+  color: #b7d9fa !important;
+}
+
+.archive-intro .archive-disclaimer {
+  font-size: .85rem;
+  color: #d2dfef;
+}
+
+.archive-controls {
+  display: grid;
+  grid-template-columns: 1fr 1fr minmax(220px, 2fr) 1.2fr auto;
+  gap: 12px;
+  align-items: end;
+  padding: 18px;
+  background: #edf4fa;
+  border: 1px solid #d2e1f0;
+  border-radius: 12px;
+}
+
+.archive-field label {
+  display: block;
+  font-size: .79rem;
+  font-weight: 700;
+  margin-bottom: 6px;
+  color: #234467;
+}
+
+.archive-field select,
+.archive-field input {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 11px 10px;
+  border: 1px solid #abc2d8;
+  border-radius: 7px;
+  background: #fff;
+  color: #203b56;
+  font-size: .92rem;
+  min-height: 44px;
+}
+
+.archive-clear {
+  min-height: 44px;
+  padding: 10px 15px;
+  background: #174a7e;
+  border: 0;
+  color: #fff;
+  border-radius: 7px;
+  cursor: pointer;
+  white-space: nowrap;
+  font-weight: 600;
+}
+
+.archive-clear:hover {
+  background: #10345a;
+}
+
+.archive-status {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 12px;
+  color: #44617a;
+  margin: 17px 0 10px;
+  font-size: .9rem;
+}
+
+.archive-status p {
+  margin: 0;
+}
+
+.archive-month {
+  margin: 24px 0 28px;
+}
+
+.archive-month h2 {
+  color: #153e64;
+  font-size: 1.28rem;
+  border-bottom: 2px solid #c5d9ec;
+  padding-bottom: 10px;
+  margin-bottom: 14px;
+}
+
+.archive-month h2 span {
+  font-size: .86rem;
+  font-weight: 500;
+  color: #647a90;
+  margin-left: 9px;
+}
+
+.archive-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr));
+  gap: 14px;
+}
+
+.archive-entry {
+  background: #fff;
+  padding: 20px;
+  border: 1px solid #dce5ee;
+  border-radius: 10px;
+  box-shadow: 0 2px 7px rgba(20, 45, 70, .04);
+  overflow-wrap: anywhere;
+}
+
+.archive-entry h3 {
+  font-size: 1.05rem;
+  line-height: 1.45;
+  color: #173b60;
+  margin: 8px 0;
+}
+
+.archive-category {
+  display: inline-block;
+  font-size: .75rem;
+  font-weight: 700;
+  color: #174a7e;
+  background: #e9f3ff;
+  padding: 5px 8px;
+  border-radius: 4px;
+}
+
+.archive-meta {
+  color: #62768b;
+  font-size: .83rem;
+  line-height: 1.55;
+}
+
+.archive-entry a {
+  display: inline-block;
+  margin-top: 12px;
+  color: #145995;
+  font-weight: 700;
+}
+
+.archive-empty {
+  padding: 35px;
+  border: 1px dashed #b4c9dc;
+  border-radius: 12px;
+  background: #f5f9fd;
+  color: #385775;
+}
+
+.archive-footer {
+  color: #566b80;
+  font-size: .85rem;
+  margin-top: 30px;
+}
+
+@media(max-width:850px) {
+  .archive-controls {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .archive-search {
+    grid-column: 1/-1;
+  }
+
+  .archive-clear {
+    grid-column: 1/-1;
+  }
+
+  .archive-intro {
+    padding: 24px 20px;
+  }
+}
+
+@media(max-width:520px) {
+  .archive-controls {
+    grid-template-columns: 1fr;
+  }
+
+  .archive-search,
+  .archive-clear {
+    grid-column: auto;
+  }
+
+  .archive-nav a {
+    flex: 1 1 auto;
+    text-align: center;
+  }
+
+  .archive-logo {
+    width: 44px;
+    height: 44px;
+  }
+}
+
+
+/* Country heading on news cards */
+.country-label {
+  display: inline-flex;
+  align-items: center;
+  width: fit-content;
+  margin-bottom: 10px;
+  padding: 6px 11px;
+  border-radius: 5px;
+  background-color: #E8F1FA;
+  color: #174A7E;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.7px;
+  line-height: 1.4;
+}
