@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Browse past approved NACIN Environment News reports by publication month.">
+  <title>Monthly News Archive | NACIN Environment News</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="archive.css">
+  <script src="archive.js" defer></script>
+</head>
+<body>
+  <header class="top">
+    <div class="shell brand">
+      <div class="archive-brand">
+        <img src="nacin-logo.png" alt="" class="archive-logo" onerror="this.style.display='none'">
+        <div><strong>NACIN <span>ENVIRONMENT NEWS</span></strong><small>Monthly news archive · Public-source reporting</small></div>
+      </div>
+      <div class="topright">WILDLIFE NEWS ARCHIVE</div>
+    </div>
+  </header>
+  <main class="shell archive-wrap">
+    <nav class="archive-nav" aria-label="Website sections">
+      <a href="index.html">Latest News</a>
+      <a href="archive.html" aria-current="page">News Archive</a>
+      <a href="analytics.html">Wildlife Analytics</a>
+      <a href="submit.html">Submit News</a>
+    </nav>
+    <section class="archive-intro">
+      <p class="archive-eyebrow">PAST REPORTS · SEARCHABLE BY MONTH</p>
+      <h1>Wildlife News Archive</h1>
+      <p>Browse approved reports that are older than 30 days, grouped by original publication month. Articles remain linked to their original publishers.</p>
+      <p class="archive-disclaimer">Months use the original article publication date, not the date the editor approved it. Undated reports are shown separately.</p>
+    </section>
+    <section class="archive-controls" aria-label="Archive filters">
+      <div class="archive-field"><label for="yearFilter">Year</label><select id="yearFilter"><option value="all">All years</option></select></div>
+      <div class="archive-field"><label for="monthFilter">Month</label><select id="monthFilter"><option value="all">All months</option></select></div>
+      <div class="archive-field archive-search"><label for="archiveSearch">Search reports</label><input id="archiveSearch" type="search" placeholder="Headline, species, state, country or publisher"></div>
+      <div class="archive-field"><label for="archiveSort">Sort by publication date</label><select id="archiveSort"><option value="desc">Newest first</option><option value="asc">Oldest first</option></select></div>
+      <button id="clearFilters" class="archive-clear" type="button">Clear filters</button>
+    </section>
+    <div class="archive-status"><p id="archiveCount" role="status" aria-live="polite">Loading approved reports…</p><p id="archiveUpdated"></p></div>
+    <div id="archiveResults" class="archive-results" aria-live="polite"></div>
+    <p class="archive-footer">Counts represent approved news reports, not necessarily distinct trafficking incidents. For the most current developments, consult the linked original source.</p>
+  </main>
+</body>
+</html>
