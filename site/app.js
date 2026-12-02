@@ -5,6 +5,34 @@ const search = document.querySelector('#search');
 const sort = document.querySelector('#sort');
 let articles = [];
 
+
+function archiveCutoff() {
+  const now = new Date();
+  const year = now.getFullYear();
+  const month = now.getMonth();
+
+  // First day of the previous calendar month
+  const cutoff = new Date(year, month - 1, 1);
+
+  return [
+    cutoff.getFullYear(),
+    String(cutoff.getMonth() + 1).padStart(2, '0'),
+    '01'
+  ].join('-');
+}
+
+function isRecentArticle(article) {
+  const date = article.published_at || article.publication_date;
+
+  if (typeof date !== 'string') return false;
+
+  const match = /^(\d{4}-\d{2}-\d{2})(?:$|T|\s)/.exec(date);
+  if (!match) return false;
+
+  return match[1] >= archiveCutoff();
+}
+
+
 function node(tag, cls, value) {
     const n = document.createElement(tag);
     if (cls) n.className = cls;
@@ -69,7 +97,13 @@ fetch('data/published.json', {
     if (!r.ok) throw Error('HTTP ' + r.status);
     return r.json()
 }).then(data => {
-    articles = Array.isArray(data) ? data.filter(x => x.status === 'published') : [];
+   
+articles = Array.isArray(data)
+  ? data.filter(x =>
+      x.status === 'published' && isRecentArticle(x)
+    )
+  : [];
+
     render()
 }).catch(() => {
     count.textContent = 'Unavailable';
