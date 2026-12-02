@@ -23,10 +23,28 @@
     if (t.getUTCFullYear() !== y || t.getUTCMonth() !== m-1 || t.getUTCDate() !== d) return null;
     return t;
   }
-  function olderThan30Days(date) {
-    if (!date) return true; // Unknown dates: separate group; never label as current.
-    return date.getTime() < Date.now() - (30 * 24 * 60 * 60 * 1000);
-  }
+
+function olderThan30Days(date) {
+  if (!date) return true;
+
+  const now = new Date();
+
+  // First day of the previous calendar month
+  const cutoff = new Date(
+    now.getFullYear(),
+    now.getMonth() - 1,
+    1
+  );
+
+  const cutoffUTC = Date.UTC(
+    cutoff.getFullYear(),
+    cutoff.getMonth(),
+    1
+  );
+
+  return date.getTime() < cutoffUTC;
+}
+
   function make(tag, className, text) {
     const e = document.createElement(tag);
     if (className) e.className = className;
