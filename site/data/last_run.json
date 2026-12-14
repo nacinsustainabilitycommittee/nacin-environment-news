@@ -1,7 +1,7 @@
 {
-  "collected_at": "2026-12-13T17:35:49+00:00",
-  "new_candidates": 1,
-  "pending_total": 261,
+  "collected_at": "2026-12-14T19:08:32+00:00",
+  "new_candidates": 2,
+  "pending_total": 262,
   "successful_searches": 6,
   "query_failures": [
     {
@@ -12,6 +12,6 @@
   ],
   "new_by_source": {
     "GDELT": 0,
-    "Google News RSS": 1
+    "Google News RSS": 2
   }
 }
