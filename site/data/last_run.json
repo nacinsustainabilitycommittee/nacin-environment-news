@@ -1,27 +1,17 @@
 {
-  "collected_at": "2026-12-15T23:00:34+00:00",
-  "new_candidates": 2,
-  "pending_total": 262,
-  "successful_searches": 4,
+  "collected_at": "2026-12-16T14:19:48+00:00",
+  "new_candidates": 18,
+  "pending_total": 280,
+  "successful_searches": 6,
   "query_failures": [
     {
       "query": "\"wildlife trafficking\" OR \"wildlife smuggling\"",
       "source": "GDELT",
       "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "query": "\"wildlife trafficking\" OR \"wildlife smuggling\"",
-      "source": "Google News RSS",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "query": "\"shahtoosh\" OR \"Tibetan antelope\" trafficking",
-      "source": "Google News RSS",
-      "error": "HTTP Error 429: Too Many Requests"
     }
   ],
   "new_by_source": {
     "GDELT": 0,
-    "Google News RSS": 2
+    "Google News RSS": 18
   }
 }
