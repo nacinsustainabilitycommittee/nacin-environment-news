@@ -16,6 +16,10 @@ on:
       - 'site/archive.html'
       - 'site/archive.css'
       - 'site/archive.js'
+      - 'site/green-campus.html'
+      - 'site/green-campus.css'
+      - 'site/green-campus-transcript.html'
+      - 'site/green-campus-media/**'
   workflow_dispatch:
 permissions:
   contents: read
