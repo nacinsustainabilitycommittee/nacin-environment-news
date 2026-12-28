@@ -1,0 +1,119 @@
+/* NACIN Green Campus Initiative — Vana Parikrama feature page */
+:root {
+  --forest: #214b32;
+  --forest-deep: #153522;
+  --leaf: #5d805f;
+  --gold: #c7a84c;
+  --ink: #24312a;
+  --muted: #68766c;
+  --paper: #f7f8f3;
+  --line: #dce4d9;
+  --white: #fff;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; color: var(--ink); background: #fff; font-family: Arial, Helvetica, sans-serif; line-height: 1.68; }
+a { color: inherit; }
+.skip-link { position: absolute; left: -9999px; top: 0; }
+.skip-link:focus { left: 1rem; z-index: 20; background: #fff; padding: .7rem; }
+.site-header { background: var(--forest-deep); color: #fff; }
+.header-inner { max-width: 1180px; margin: auto; padding: 14px 24px; display: flex; align-items: center; justify-content: space-between; gap: 24px; }
+.brand { display: flex; align-items: center; gap: 12px; color: #fff; text-decoration: none; letter-spacing: .04em; }
+.brand-mark { width: 38px; height: 38px; border: 1px solid var(--gold); color: var(--gold); border-radius: 50%; display: grid; place-items: center; font-family: Georgia, serif; font-size: 21px; }
+.brand strong, .brand small { display: block; }
+.brand strong { font-size: 12px; letter-spacing: .12em; }
+.brand small { color: #d9e4d8; font-size: 11px; letter-spacing: .08em; margin-top: 2px; }
+nav { display: flex; gap: 22px; flex-wrap: wrap; }
+nav a { color: #edf3ed; font-size: 13px; text-decoration: none; }
+nav a:hover { color: #f0d27a; }
+.hero { position: relative; min-height: 560px; display: flex; align-items: center; overflow: hidden; background: var(--forest-deep); color: white; }
+.hero-image { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 36%; opacity: .55; }
+.hero-shade { position: absolute; inset: 0; background: linear-gradient(90deg, rgba(9,31,18,.94) 0%, rgba(9,31,18,.72) 48%, rgba(9,31,18,.15) 100%); }
+.hero-content { position: relative; z-index: 1; max-width: 1180px; width: 100%; margin: auto; padding: 82px 24px; }
+.eyebrow, .section-kicker { color: var(--gold); font-size: 11px; font-weight: 700; letter-spacing: .18em; text-transform: uppercase; }
+.hero h1 { margin: 16px 0 8px; font: 600 clamp(48px, 8vw, 86px)/1.04 Georgia, 'Times New Roman', serif; letter-spacing: -.035em; }
+.hero-subtitle { max-width: 610px; font: 21px/1.5 Georgia, serif; color: #f1f4ec; }
+.hero-credit { color: #d8e1d6; font-size: 13px; margin: 24px 0 30px; }
+.primary-link, .secondary-link { display: inline-flex; align-items: center; justify-content: center; gap: 10px; padding: 13px 19px; text-decoration: none; font-weight: 700; font-size: 13px; border-radius: 3px; }
+.primary-link { color: #172d1d; background: #d9bd69; }
+.primary-link:hover { background: #ebd58e; }
+.secondary-link { border: 1px solid #cdd8cd; color: #fff; }
+.section { max-width: 1120px; margin: auto; padding: 76px 24px; }
+.section-kicker { color: var(--leaf); }
+h2 { color: var(--forest); font: 600 clamp(30px, 4vw, 43px)/1.15 Georgia, serif; letter-spacing: -.02em; margin: 10px 0 20px; }
+.lead { color: #3c4b40; font: 20px/1.65 Georgia, serif; }
+.intro p:not(.lead), .ecological p { max-width: 900px; }
+blockquote { margin: 30px 0 0; padding: 22px 26px; background: #f1f4ed; border-left: 4px solid var(--leaf); color: var(--forest); font: italic 19px/1.55 Georgia, serif; }
+blockquote cite { display: block; margin-top: 10px; color: var(--muted); font: 700 12px Arial, sans-serif; }
+.stats-band { background: #edf2e9; border-top: 1px solid #d6e0d3; border-bottom: 1px solid #d6e0d3; display: grid; grid-template-columns: repeat(4,1fr); max-width: none; padding: 28px max(24px, calc((100% - 1070px)/2)); gap: 20px; }
+.stat { text-align: center; padding: 8px 14px; border-right: 1px solid #cbd8c9; }
+.stat:last-child { border: 0; }
+.stat strong { display: block; color: var(--forest); font: 700 38px Georgia, serif; }
+.stat span { display: block; color: #536456; font-size: 13px; }
+.section-intro { max-width: 800px; color: var(--muted); }
+.vana-grid { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 18px; margin-top: 34px; }
+.vana-card { position: relative; background: #fbfcf9; border: 1px solid var(--line); border-top: 4px solid var(--leaf); padding: 26px 26px 22px; border-radius: 3px; }
+.vana-number { color: #b99a47; font-size: 11px; font-weight: 800; letter-spacing: .16em; }
+.vana-card h3 { color: var(--forest); font: 600 26px/1.2 Georgia, serif; margin: 7px 0 4px; }
+.tagline { color: #9b8139; font-size: 13px; font-style: italic; font-weight: 700; margin: 0 0 15px; }
+.vana-card p:not(.tagline) { color: #4b594e; font-size: 14px; line-height: 1.72; }
+.themes { display: flex; flex-wrap: wrap; gap: 6px; margin: 18px 0 0; }
+.themes span { background: #eaf0e7; color: #48624b; padding: 5px 8px; border-radius: 2px; font-size: 10px; font-weight: 700; }
+.water-section { background: var(--forest-deep); color: #e8f0e8; }
+.water-section .section-kicker { color: #d7bd69; }
+.water-section h2 { color: #fff; }
+.water-section .lead { color: #d9e4d8; }
+.water-stats { display: grid; grid-template-columns: repeat(4,1fr); gap: 12px; margin: 32px 0 20px; }
+.water-stats div { padding: 20px 14px; border: 1px solid rgba(255,255,255,.23); background: rgba(255,255,255,.05); }
+.water-stats strong { display: block; color: #e0c46d; font: 700 27px Georgia, serif; margin-bottom: 7px; }
+.water-stats span { display: block; color: #d7e1d6; font-size: 12px; line-height: 1.5; }
+.note { color: #c5d2c5; font-size: 12px; }
+.two-col { display: grid; grid-template-columns: 1.4fr 1fr; gap: 36px; align-items: center; }
+.pull-quote { padding: 30px; background: #f0f3ed; border-left: 4px solid var(--gold); color: var(--forest); font: italic 23px/1.45 Georgia, serif; }
+.pull-quote p { margin: 0 0 12px; }
+.pull-quote small { font: 700 11px Arial, sans-serif; color: var(--muted); }
+.closing-title { margin-top: 48px; }
+.gallery-section { padding-top: 28px; }
+.page-gallery { display: grid; grid-template-columns: repeat(4,minmax(0,1fr)); gap: 16px; margin-top: 28px; }
+.page-gallery a { text-decoration: none; color: var(--forest); font-size: 12px; font-weight: 700; }
+.page-gallery img { display: block; width: 100%; aspect-ratio: 3/4; object-fit: cover; object-position: top; border: 1px solid #dfe5dc; box-shadow: 0 5px 16px rgba(20,50,28,.08); transition: transform .2s ease, box-shadow .2s ease; }
+.page-gallery a:hover img { transform: translateY(-3px); box-shadow: 0 9px 22px rgba(20,50,28,.16); }
+.page-gallery span { display: block; padding-top: 8px; }
+.magazine-cta { max-width: 1120px; margin: 0 auto 70px; padding: 34px 38px; background: #edf2e9; display: flex; align-items: center; justify-content: space-between; gap: 28px; }
+.magazine-cta h2 { font-size: 30px; margin-bottom: 8px; }
+.magazine-cta p { margin: 0; color: #5d6b60; max-width: 600px; font-size: 14px; }
+.cta-actions { display: flex; gap: 10px; flex-wrap: wrap; }
+.cta-actions .secondary-link { color: var(--forest); border-color: #9eaf9d; }
+.site-footer { background: #132e1d; color: #dce6dc; padding: 38px max(24px, calc((100% - 1070px)/2)); font-size: 12px; }
+.site-footer p { max-width: 1000px; }
+.site-footer a { color: #e2c66e; text-decoration: none; }
+.footer-note { color: #aebead; }
+@media (max-width: 760px) {
+  .header-inner { align-items: flex-start; flex-direction: column; gap: 12px; }
+  nav { gap: 15px; }
+  .hero { min-height: 500px; }
+  .hero-shade { background: linear-gradient(90deg, rgba(9,31,18,.9), rgba(9,31,18,.45)); }
+  .hero-subtitle { font-size: 18px; }
+  .section { padding: 54px 20px; }
+  .stats-band { grid-template-columns: 1fr; padding: 18px 20px; gap: 0; }
+  .stat { border-right: 0; border-bottom: 1px solid #cbd8c9; }
+  .stat:last-child { border-bottom: 0; }
+  .vana-grid { grid-template-columns: 1fr; }
+  .water-stats { grid-template-columns: repeat(2,1fr); }
+  .two-col { grid-template-columns: 1fr; gap: 16px; }
+  .page-gallery { grid-template-columns: repeat(2,minmax(0,1fr)); }
+  .magazine-cta { margin: 0 20px 44px; padding: 28px 22px; align-items: flex-start; flex-direction: column; }
+}
+@media (max-width: 380px) {
+  .page-gallery { grid-template-columns: 1fr 1fr; gap: 10px; }
+  .water-stats { grid-template-columns: 1fr 1fr; }
+  .hero h1 { font-size: 47px; }
+}
+
+/* Full text transcript */
+.transcript-wrap { max-width: 1000px; margin: auto; padding: 55px 24px 80px; }
+.transcript-wrap > h1 { color: var(--forest); font: 600 clamp(32px,5vw,48px)/1.15 Georgia,serif; }
+.transcript-wrap > p { max-width: 850px; color: var(--muted); }
+.transcript-page { margin: 34px 0; padding: 25px; background: #fbfcf9; border: 1px solid var(--line); border-top: 3px solid var(--leaf); }
+.transcript-page h2 { font: 700 16px Arial,sans-serif; margin: 0 0 14px; }
+.transcript-page pre { margin: 0; white-space: pre-wrap; overflow-wrap: anywhere; font: 14px/1.7 Arial, sans-serif; color: #34443a; }
