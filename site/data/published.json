@@ -1,5 +1,28 @@
 [
   {
+    "id": "5f297dd23132f0cd",
+    "title": "Ikeja Customs intercepts vehicle conveying smuggled wildlife - Punch Newspapers",
+    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOblRNQXRBUVhDNFA4cUZicGtCNW5ETHNrNEtBdU8yajNkSUxKeVRFSkJnQzdLLWpqb3RMUE5RZDl1X1hFRG4wSUNGQkQySzBJTmdFZVU4cXdBZnhQYkJoZlA3cW1vWDB1Uk5vSW1SUzB5c3dVbUlmcDdTYVNHaWxQN3ZsREVoWTFp?oc=5",
+    "source": "Punch Newspapers",
+    "source_country": null,
+    "published_at": "2026-12-23T23:51:21+00:00",
+    "discovered_at": "2026-12-24T10:17:55+00:00",
+    "status": "published",
+    "query": "\"wildlife trafficking\" OR \"wildlife smuggling\"",
+    "editor_note": "",
+    "category": "Wildlife trafficking",
+    "species": [
+      "Ostrich",
+      "Porcupine",
+      "Civet",
+      "Honey Badger"
+    ],
+    "incident_country": "Nigeria",
+    "metadata_status": "verified",
+    "reviewed_at": "2026-12-28T04:04:55+00:00",
+    "reviewed_by": "nacinsustainabilitycommittee"
+  },
+  {
     "id": "41d0952a29a7cd72",
     "title": "Punjab Wildlife crackdown: 343 bird eggs seized, four arrested - Pakistan Observer",
     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQTF9uMTNpY0JBREpPWGFpek04U0g5SzRRX0pBZG9kSjVxZ2M4NXR0eDJ0V0lJdHpaZkM5X3ZlcWNxaUdfMUY0enZycEwtaHpFczR4a20xZjRDYWlqSVlOdXJVWHdEa3RZSlVId1ppbFZzd0k5ZU1qM09Pa29yQ2xWMVhsT05HOXFJSEhwS0l3?oc=5",
