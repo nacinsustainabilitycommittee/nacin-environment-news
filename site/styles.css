@@ -438,3 +438,35 @@ select:focus-visible {
   letter-spacing: 0.7px;
   line-height: 1.4;
 }
+
+/* Monthly News Archive - compact top-right navigation link */
+header {
+  position: relative;
+}
+
+.archive-nav-link {
+  position: absolute;
+  top: 16px;
+  right: 24px;
+  z-index: 10;
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: none;
+  padding: 8px 12px;
+  border: 1px solid rgba(255,255,255,0.45);
+  border-radius: 6px;
+}
+
+.archive-nav-link:hover {
+  background: rgba(255,255,255,0.12);
+}
+
+@media (max-width: 600px) {
+  .archive-nav-link {
+    top: 8px;
+    right: 12px;
+    font-size: 11px;
+    padding: 6px 8px;
+  }
+}
